@@ -29,6 +29,7 @@ struct NewProjectSheet: View {
                         
                         TextField("Enter project name", text: $projectName)
                             .textFieldStyle(.plain)
+                            .foregroundStyle(Color.textPrimary)
                             .padding(Theme.spacing)
                             .background(Color.bgLight)
                             .cornerRadius(Theme.cornerRadius)
@@ -57,6 +58,8 @@ struct NewProjectSheet: View {
                                 displayedComponents: [.date]
                             )
                             .datePickerStyle(.compact)
+                            .foregroundStyle(Color.textPrimary)
+                            .environment(\.colorScheme, .dark)
                             .padding(Theme.spacing)
                             .background(Color.bgLight)
                             .cornerRadius(Theme.cornerRadius)
